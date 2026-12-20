@@ -7,7 +7,7 @@ from pathlib import Path
 import sqlite3, json, random, time
 from datetime import datetime, timezone, timedelta
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 DB = Path(__file__).with_name('tracepoint.db')
 app = FastAPI(title='TracePoint Anomaly Watch API', version='1.0.0', description='Defensive event monitoring and anomaly scoring API')
 app.add_middleware(CORSMiddleware, allow_origins=['*'], allow_credentials=False, allow_methods=['*'], allow_headers=['*'])
