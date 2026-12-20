@@ -118,4 +118,4 @@ def seed_demo():
         made.append(insert_event(d))
     return {'inserted':len(made),'message':'Demo events generated'}
 
-app.mount('/', StaticFiles(directory=ROOT/'frontend', html=True), name='frontend')
+app.mount('/', StaticFiles(directory=ROOT, html=True), name='frontend')
